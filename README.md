@@ -15,7 +15,7 @@ Businesses can improve their lead generation efforts through:
 
 A well-planned lead generation strategy helps businesses connect with people who are interested in their products or services.
 
-Businesses looking to understand this topic further can explore [lead generation specialists]([(https://capsley.com/)) for additional insights.
+Businesses looking to understand this topic further can explore [lead generation specialist services]([(https://capsley.com/)) for additional insights.
 
 ## Further Reading
 
